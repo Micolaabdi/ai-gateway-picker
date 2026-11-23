@@ -88,22 +88,22 @@ Blended $/M tokens (3:1 input:output), from the
 
 <!-- PRICE-TABLE:START -->
 
-_Snapshot 2026-11-16T10:22:19Z — source: [llm-gateway-price-tracker](https://github.com/Micolaabdi/llm-gateway-price-tracker) (AtmoRouter public API vs OpenRouter public API, matched by model id)._
+_Snapshot 2026-11-23T11:30:20Z — source: [llm-gateway-price-tracker](https://github.com/Micolaabdi/llm-gateway-price-tracker) (AtmoRouter public API vs OpenRouter public API, matched by model id)._
 
 | Model (AtmoRouter id) | In $/M | Out $/M | Blended | vs OpenRouter | Context |
 |---|---|---|---|---|---|
-| `mimotp/mimo-v2.6-flash` | $0.0003 | $0.0007 | $0.0004 | −100% vs OR | 1000k |
 | `zai/glm-5.3-flash` | $0.0004 | $0.0013 | $0.0006 | −99% vs OR | 1000k |
 | `mm/MiniMax-M3.1-Flash` | $0.0004 | $0.0015 | $0.0007 | — | 1000k |
 | `mm/MiniMax-M3.1-Flash-Preview` | $0.0004 | $0.0015 | $0.0007 | — | 1000k |
 | `zai/glm-4.6v` | $0.0008 | $0.0022 | $0.0011 | −100% vs OR | 200k |
-| `mm/MiniMax-M2` | $0.0008 | $0.0030 | $0.0013 | — | 204k |
-| `mm/MiniMax-M2.1` | $0.0008 | $0.0030 | $0.0013 | — | 204k |
 | `mm/MiniMax-M2.5` | $0.0008 | $0.0030 | $0.0013 | — | 204k |
 | `mm/MiniMax-M2.7` | $0.0008 | $0.0030 | $0.0013 | — | 204k |
 | `mm/MiniMax-M3` | $0.0008 | $0.0030 | $0.0013 | — | 1000k |
+| `mm/MiniMax-M2.5-highspeed` | $0.0015 | $0.0060 | $0.0026 | — | 204k |
+| `mm/MiniMax-M2.7-highspeed` | $0.0015 | $0.0060 | $0.0026 | — | 204k |
+| `ali/qwen3.8-omni-flash` | $0.0034 | $0.011 | $0.0052 | −98% vs OR | 1000k |
 
-_All 152 models in the tracker data file. Check any gateway's own pricing page before committing budget — prices move._
+_All 169 models in the tracker data file. Check any gateway's own pricing page before committing budget — prices move._
 
 <!-- PRICE-TABLE:END -->
 
